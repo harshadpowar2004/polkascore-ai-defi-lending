@@ -74,7 +74,6 @@ polkascore/
 ├── ai-model        # ML model (FastAPI)
 ├── contracts       # Solidity smart contracts
 ├── demo            # Demo video & screenshots
-├── architecture    # System design diagram
 └── README.md
 ```
 
